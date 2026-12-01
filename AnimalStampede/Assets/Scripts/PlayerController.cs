@@ -1,0 +1,36 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class PlayerController : MonoBehaviour
+{
+    public InputAction moveAction;
+    public Vector2 moveInput;
+    public float moveSpeed = 10.0f;
+    public float xRange = 10.0f;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        moveAction.Enable();
+    }
+
+    // Update is called once per frame 
+    void Update()
+    {
+        //keep player in bounds
+        if (transform.position.x < -xRange)
+        {
+            transform.position = new Vector3(-xRange, transform.position.y, transform.position.z);
+        }
+        if (transform.position.x > xRange)
+        {
+            transform.position = new Vector3(xRange, transform.position.y, transform.position.z);
+        }
+
+        //read moveActions input
+        moveInput = moveAction.ReadValue<Vector2>();
+
+        //Move the player 
+        transform.Translate(Vector3.right * Time.deltaTime * moveInput.x * moveSpeed);
+    }
+}
