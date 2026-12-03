@@ -363,6 +363,72 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1186986535}
   m_SourcePrefab: {fileID: 100100000, guid: f3f69bcf5a1514c458ed5c9b96f28e34, type: 3}
+--- !u!1 &420722295
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 420722296}
+  - component: {fileID: 420722297}
+  m_Layer: 0
+  m_Name: SpawnManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &420722296
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420722295}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -7.40515, y: -0, z: 1.58132}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &420722297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420722295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c5d80b374c2d6d4eb8de4a222ca3c7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
+  animalPrefabs:
+  - {fileID: 3519904745286084759, guid: 4e39eda523eb070439d772c7ba651ead, type: 3}
+  - {fileID: 6729917915777801359, guid: be3a2ff7a08f184448557a65dd204264, type: 3}
+  - {fileID: 2920704944681615885, guid: b50da0bf03f9f3c4ab3dbabf0fc8266b, type: 3}
+  spawnAction:
+    m_Name: Spawn
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: faf0ef39-be77-41ad-a5fe-d3e2fcfb3d16
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: 5bea6f04-e3e7-4985-a094-854709b2ea9f
+      m_Path: <Keyboard>/s
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Spawn
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
 --- !u!1 &425805626
 GameObject:
   m_ObjectHideFlags: 0
@@ -901,7 +967,7 @@ MonoBehaviour:
     m_Flags: 0
     m_Priority: 0
   moveInput: {x: 0, y: 0}
-  moveSpeed: 10
+  moveSpeed: 15
   xRange: 12
   projectilePrefab: {fileID: 8903121091910102312, guid: 00a8bad2e66e9e347ad5149bd902f48f, type: 3}
   fireAction:
@@ -1159,6 +1225,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 991156634408279980, guid: 00a8bad2e66e9e347ad5149bd902f48f, type: 3}
+      propertyPath: speed
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 8903121091910102312, guid: 00a8bad2e66e9e347ad5149bd902f48f, type: 3}
       propertyPath: m_Name
       value: Food_Steak_01
@@ -1183,3 +1253,4 @@ SceneRoots:
   - {fileID: 356929582}
   - {fileID: 870478270}
   - {fileID: 1004081641}
+  - {fileID: 420722296}
