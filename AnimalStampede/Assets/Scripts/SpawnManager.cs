@@ -23,7 +23,7 @@ public class SpawnManager : MonoBehaviour
 
     }
 
-    //this is the function to 
+    //this is the function to spawn random animals
     void SpawnRandomAnimal()
     {
         int animalIndex = Random.Range(0, animalPrefabs.Length);

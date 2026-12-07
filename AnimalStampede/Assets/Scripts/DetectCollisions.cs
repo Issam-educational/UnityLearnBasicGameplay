@@ -13,7 +13,8 @@ public class DetectCollisions : MonoBehaviour
     {
         
     }
-    private void OnTriggerEnter(Collider other)
+    //if touching animal delete pizza and animal
+    private void OnTriggerEnter(Collider other) 
     {
         Destroy(gameObject);
         Destroy(other.gameObject);
